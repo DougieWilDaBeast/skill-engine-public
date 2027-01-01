@@ -26,6 +26,10 @@ September 2026.
   into logged practice, finished steps and new skills, and shows you each change before it is saved.
 - **Action, then reflection.** Every finished mission ends with a short debrief: what happened, what
   surprised you, what you would change.
+- **A status window.** Your rank, areas, top skills and quest log in one glowing game screen, with every
+  number taken from what you have actually done.
+- **Reminders that know when to stop.** After five that led to nothing they drop to one a week, until
+  you do something again.
 - **Friends and quests.** Send a friend a mission, or ask them into a quest you run together.
 
 <p align="center">
